@@ -1,0 +1,6 @@
+services:
+  make-eight:
+    build: .
+    ports:
+      - "47836:47836"
+    restart: unless-stopped
